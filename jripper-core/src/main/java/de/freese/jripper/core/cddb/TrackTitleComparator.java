@@ -13,7 +13,7 @@ public class TrackTitleComparator implements Comparator<String> {
             final int track1 = Integer.parseInt(arg0.substring(6));
             final int track2 = Integer.parseInt(arg1.substring(6));
 
-            return track1 - track2;
+            return Integer.compare(track1, track2);
         }
 
         return arg0.compareTo(arg1);
